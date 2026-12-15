@@ -1,7 +1,7 @@
 Hexo-Theme-freemind.bithack
 ===
 
-[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ares-X)
+[![Sponsor](https://img.shields.io/badge/Sponsor-444c56?style=flat&logo=githubsponsors&logoColor=ff80b5)](https://github.com/sponsors/Ares-X)
 
 ![screenshot](https://i.loli.net/2019/12/29/lIi6JXUCj45MGtk.png)
 
