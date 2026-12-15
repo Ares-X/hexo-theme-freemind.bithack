@@ -1,6 +1,8 @@
 Hexo-Theme-freemind.bithack
 ===
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Ares-X)
+
 ![screenshot](https://i.loli.net/2019/12/29/lIi6JXUCj45MGtk.png)
 
 freemind.bithack modified by freemind.386 ,changed some color combination and font.
